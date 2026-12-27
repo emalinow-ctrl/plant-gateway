@@ -1,0 +1,11 @@
+[package]
+name = "plant-bridge"
+version = "0.1.0"
+edition = "2024"
+description = "Runs the Rust boiler simulator in real time and serves its readings over Modbus TCP."
+
+# The simulator lives in its own repository. Clone it next to this one, or point the path elsewhere.
+[dependencies]
+plant = { path = "../../sharp-to-rust-main/crates/plant" }
+
+[workspace]

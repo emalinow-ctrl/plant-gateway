@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/PlantGateway.Modbus/PlantGateway.Modbus.csproj" />
+    <Project Path="src/PlantGateway/PlantGateway.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/PlantGateway.Tests/PlantGateway.Tests.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,8 @@
+bin/
+obj/
+target/
+*.user
+.vs/
+.idea/
+TestResults/
+readings*.jsonl
